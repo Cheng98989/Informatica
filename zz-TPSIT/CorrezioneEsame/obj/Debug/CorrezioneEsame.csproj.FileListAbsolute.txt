@@ -1,0 +1,11 @@
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\bin\Debug\CorrezioneEsame.exe.config
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\bin\Debug\CorrezioneEsame.exe
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\bin\Debug\CorrezioneEsame.pdb
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.csproj.AssemblyReference.cache
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.Form1.resources
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.Properties.Resources.resources
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.csproj.GenerateResource.cache
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.csproj.CoreCompileInputs.cache
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.exe
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.pdb
+C:\Users\hu.23119\Documents\GitHub\Informatica\zz-TPSIT\CorrezioneEsame\obj\Debug\CorrezioneEsame.exe.config
